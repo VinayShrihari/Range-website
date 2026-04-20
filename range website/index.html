@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Range Academy</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+
+<body>
+
+    <button onclick="document.querySelector('.modal').classList.add('show')">
+  TEST POPUP
+</button>
+
+
+
+    <!-- MODAL (PUT HERE AT TOP) -->
+    <div class="modal">
+        <div class="modal-box">
+
+            <span class="close">&times;</span>
+            <h2>Get a Call Back</h2>
+
+            <form action="https://formsubmit.co/vinaykumarmk89vinu@gmail.com" method="POST">
+
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_subject" value="New Lead - Range Academy">
+
+                <input type="text" name="name" placeholder="Student Name" required>
+                <input type="tel" name="phone" placeholder="Mobile Number" required>
+
+                <select name="class" required>
+                    <option value="">Select Class</option>
+                    <option>Class 8</option>
+                    <option>Class 9</option>
+                    <option>Class 10</option>
+                </select>
+
+                <select name="course" required>
+                    <option value="">Select Course</option>
+                    <option>Regular Coaching</option>
+                    <option>Navodaya Entrance</option>
+                    <option>Sainik School</option>
+                </select>
+
+                <select name="type">
+                    <option value="">I am</option>
+                    <option>Student</option>
+                    <option>Parent</option>
+                </select>
+
+                <button type="submit">Request Call</button>
+
+            </form>
+
+        </div>
+    </div>
+
+    <!-- whatsapp -->
+
+    <a href="https://wa.me/918660336287?text=Hello%20I%20am%20interested%20in%20joining%20Range%20Academy"
+        target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+        <span>Chat</span>
+    </a>
+
+
+    <!-----instagm-->
+    <a href="https://instagram.com/your_username" target="_blank" class="instagram-btn">
+        <i class="fab fa-instagram"></i>
+        <span>Instagram</span>
+    </a>
+
+
+    <!-- splash screen -->
+    <div id="loader">
+        <div class="loader-inner">
+
+            <div class="logo-wrap">
+                <img src="images/splashlogo.png" class="loader-logo">
+            </div>
+
+            <h2 class="loader-title">Range Academy</h2>
+            <p class="loader-tagline" id="tagline"></p>
+
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="brand">
+            <img src="images/logo.png" class="logo-icon">
+            <span class="brand-text">Range Academy</span>
+        </div>
+
+        <!-- HAMBURGER -->
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+        <!-- MENU -->
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+    <section id="home">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>
+                Strong Foundation.<br>
+                <span id="typing"></span>
+            </h1>
+            <p>Coaching for Class 8, 9, 10, Navodaya & Sainik Entrance</p>
+            <a href="#contact" class="btn">Join Now</a>
+            <button class="btn" onclick="openForm()">Enquire Now</button>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <div class="about-wrapper">
+
+            <h2>Our Vision</h2>
+
+            <div class="about-container">
+
+                <!-- LEFT -->
+                <div class="about-left">
+
+                    <div class="text-box">
+                        <p>
+                            Ranger Academy: Lighting the Path from Illusion to Truth
+
+                            In a world of relentless change and fierce competition, where yesterday's skills fade
+                            tomorrow,
+                            Ranger Academy stands as a beacon of transformation. This is no ordinary learning
+                            institution—
+                            it's a forge for the future, where young minds are equipped not just with knowledge, but
+                            with
+                            the unshakeable life skills to thrive amidst uncertainty.
+                        </p>
+
+                        <p>
+                            Imagine students emerging not as passive learners, but as rangers of their
+                            destiny—masters
+                            of
+                            adaptability, emotional intelligence, critical thinking, and ethical leadership. Our
+                            immersive
+                            programs blend real-world challenges with hands-on experiences: survival simulations
+                            that
+                            build
+                            grit, collaborative projects that hone teamwork, mindfulness practices that cultivate
+                            inner
+                            strength, and innovation labs that spark entrepreneurial fire. From financial literacy
+                            to
+                            digital fluency, conflict resolution to sustainable living, every lesson prepares them
+                            for
+                            the
+                            wild terrains of career, relationships, and self-discovery.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT -->
+                <div class="about-right">
+                    <div class="floating-logo">
+                        <img src="images/logo.png">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOUNDER -->
+    <section id="founder">
+
+        <div class="founder-container">
+
+            <!-- LEFT -->
+            <div class="founder-text">
+
+                <h2>Founder’s Note</h2>
+
+                <div class="text-box">
+                    <p>
+                        At its heart beats the ancient wisdom of the Upanishads: "Asato ma sad gamaya" —
+                        Lead me from the unreal to the real; from darkness to light; from death to immortality.
+                        This sacred mantra isn't a mere slogan; it's our guiding philosophy.
+                        We shatter illusions of complacency, igniting the inner truth that empowers students
+                        to navigate chaos with clarity, resilience, and purpose.
+                    </p>
+
+                    <p>
+                        Ranger Academy doesn't just educate; it awakens.
+                        We turn dreamers into doers, vulnerabilities into superpowers, and aspirations into
+                        achievements.
+                        In an era demanding more than degrees—demanding character—our alumni lead with authenticity,
+                        outpacing competitors by embodying truth in action.
+
+                        Join us. Step from the shadows of "Asato" into the brilliance of "Satya."
+                        At Ranger Academy, your journey to an empowered life begins today.
+                    </p>
+                </div>
+
+                <span class="founder-name">
+                    — Shreedhar, Founder Range Academy
+                </span>
+
+            </div>
+
+            <!-- RIGHT -->
+            <div class="founder-image">
+                <img src="images/founder.jpg">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="course-container">
+            <div class="card">
+                <h3>Class 8–10</h3>
+                <p>Strong basics in Maths & Science</p>
+            </div>
+
+            <div class="card">
+                <h3>Navodaya</h3>
+                <p>Focused entrance coaching</p>
+            </div>
+
+            <div class="card">
+                <h3>Sainik School</h3>
+                <p>Complete preparation program</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- revies-->
+    <section id="reviews">
+        <h2>What Our Students Say</h2>
+
+        <div class="slider">
+            <div class="slide-track">
+
+                <!-- REVIEW 1 -->
+                <div class="review-card">
+                    <p>"Best coaching for strong basics."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Rahul, Class 10</span>
+                </div>
+
+                <!-- REVIEW 2 -->
+                <div class="review-card">
+                    <p>"Helped me clear Navodaya exam."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Sneha</span>
+                </div>
+
+                <!-- REVIEW 3 -->
+                <div class="review-card">
+                    <p>"Personal attention is very good."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Arjun</span>
+                </div>
+
+                <!-- DUPLICATE (for smooth loop) -->
+                <div class="review-card">
+                    <p>"Best coaching for strong basics."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Rahul</span>
+                </div>
+
+                <div class="review-card">
+                    <p>"Helped me clear Navodaya exam."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Sneha</span>
+                </div>
+
+                <div class="review-card">
+                    <p>"Personal attention is very good."</p>
+                    <h4>⭐⭐⭐⭐⭐</h4>
+                    <span>- Arjun</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get a Call Back</h2>
+
+        <form action="https://formsubmit.co/vinaykumarmk89vinu@gmail.com" method="POST" class="contact-form">
+
+            <!-- settings -->
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Lead - Range Academy">
+
+            <!-- NAME -->
+            <input type="text" name="name" placeholder="Student Name" required>
+
+            <!-- PHONE -->
+            <input type="tel" name="phone" placeholder="Mobile Number" required>
+
+            <!-- CLASS -->
+            <select name="class" required>
+                <option value="">Select Class</option>
+                <option>Class 8</option>
+                <option>Class 9</option>
+                <option>Class 10</option>
+            </select>
+
+            <!-- COURSE -->
+            <select name="course" required>
+                <option value="">Select Course</option>
+                <option>Regular Coaching</option>
+                <option>Navodaya Entrance</option>
+                <option>Sainik School</option>
+            </select>
+
+            <!-- PARENT / STUDENT -->
+            <select name="type">
+                <option value="">I am</option>
+                <option>Student</option>
+                <option>Parent</option>
+            </select>
+
+            <!-- BUTTON -->
+            <button type="submit" class="btn">Request Call</button>
+
+        </form>
+    </section>
+
+    <section id="map">
+        <h2>Find Us</h2>
+        <!--map-->
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d62353.168631659384!2d76.1551846!3d12.378039699999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x3baf7b0052a667e1%3A0x929841f15e7b8ac3!2sRANGE%20TUTORIALS%2C%208H8V%2BMJ7%2C%20Ring%20Rd%2C%20near%20sankalpa%20temple%20tree%20apartment%2C%202nd%20Phase%2C%20Vijayanagar%204th%20Stage%2C%20Mysuru%2C%20Karnataka%20570032!3m2!1d12.3166744!2d76.59405249999999!5e0!3m2!1sen!2sin!4v1776361259974!5m2!1sen!2sin"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+
+        <a href="https://www.google.com/maps?q=RANGE+TUTORIALS+Mysuru" target="_blank" class="btn">
+            📍 Get Directions
+        </a>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
